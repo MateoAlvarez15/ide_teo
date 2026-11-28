@@ -1,0 +1,19 @@
+{
+  "name": "ide-teo",
+  "version": "0.1.0",
+  "description": "Terminal con pestañas de PowerShell, se abre con el comando teo",
+  "main": "src/server.js",
+  "bin": {
+    "teo": "bin/teo.js"
+  },
+  "scripts": {
+    "start": "node bin/teo.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@lydell/node-pty": "1.2.0-beta.15",
+    "@xterm/headless": "^6.0.0"
+  }
+}
